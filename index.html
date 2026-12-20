@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ToshiData | Data analytics and BI consulting</title>
-<meta name="description" content="ToshiData is Sam Brown's analytics consultancy: Power BI dashboards, data pipelines and AI automation for businesses whose numbers live in too many systems.">
+<title>ToshiData | Clarity for how your business runs</title>
+<meta name="description" content="ToshiData connects the systems your business runs on, turns them into one picture you can trust, and automates the busywork around it.">
 <link rel="canonical" href="https://toshidata.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://toshidata.io/">
-<meta property="og:title" content="ToshiData | Data analytics and BI consulting">
-<meta property="og:description" content="Power BI dashboards, data pipelines and AI automation for businesses whose numbers live in too many systems.">
+<meta property="og:title" content="ToshiData | Answers to questions you didn't know to ask">
+<meta property="og:description" content="One clear picture of your business, and the busywork around it handled automatically.">
 <meta name="theme-color" content="#10302b">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310302b'/%3E%3Cpath d='M8 10h16M16 10v13' stroke='%23e9c46a' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,199 +17,203 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --kelp: #10302b;      /* ink, header, footer */
-    --tide: #1f6f6b;      /* links, rules that carry meaning */
-    --shoal: #dce9e6;     /* hairlines, quiet fills */
-    --paper: #f6f8f7;     /* page */
-    --sheet: #ffffff;     /* ledger surface */
-    --sun: #e9c46a;       /* the one accent: the number that ties */
-    --muted: #51655f;
+    --kelp: #10302b;      /* deep water: hero, footer, ink */
+    --tide: #1f6f6b;      /* links on light ground */
+    --foam: #cfe2de;      /* strands, soft text on dark */
+    --paper: #f6f8f7;     /* light ground */
+    --rule: #dce9e6;      /* hairlines */
+    --sun: #e9c46a;       /* the one clear line */
     --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
     --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   }
   *, *::before, *::after { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
-    margin: 0;
-    background: var(--paper);
-    color: var(--kelp);
-    font-family: var(--body);
-    font-size: 1.0625rem;
-    line-height: 1.6;
+    margin: 0; background: var(--paper); color: var(--kelp);
+    font-family: var(--body); font-size: 1.125rem; line-height: 1.6;
   }
   a { color: var(--tide); text-underline-offset: 0.18em; }
   a:hover { color: var(--kelp); }
-  :focus-visible { outline: 3px solid var(--tide); outline-offset: 3px; border-radius: 2px; }
-
-  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
-
-  /* Header */
-  .top { padding: 1.5rem 0; }
-  .top .wrap { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
-  .wordmark {
-    font-family: var(--display); font-weight: 700; font-size: 1.375rem;
-    letter-spacing: -0.02em; color: var(--kelp); text-decoration: none;
-  }
-  .top-link { font-weight: 500; }
+  :focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 2px; }
+  .wrap { max-width: 70rem; margin: 0 auto; padding: 0 1.5rem; }
 
   /* Hero */
-  .hero { padding: 3.5rem 0 5rem; }
-  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 4rem; align-items: center; }
+  .hero { background: var(--kelp); color: #fff; overflow: hidden; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-top: 1.75rem; }
+  .wordmark { font-family: var(--display); font-weight: 700; font-size: 1.375rem; letter-spacing: -0.02em; color: #fff; text-decoration: none; }
+  .top-link { color: var(--foam); font-weight: 500; font-size: 1rem; }
+  .top-link:hover { color: #fff; }
+  .pitch { padding-top: clamp(2.75rem, 6vw, 4.5rem); }
   h1 {
     font-family: var(--display); font-weight: 700;
-    font-size: clamp(2.5rem, 6.2vw, 4.5rem);
-    line-height: 1.02; letter-spacing: -0.035em;
-    margin: 0 0 1.5rem; max-width: 12ch;
+    font-size: clamp(2.75rem, 6.3vw, 5.25rem);
+    line-height: 1; letter-spacing: -0.04em;
+    margin: 0 0 1.75rem; text-wrap: balance;
   }
-  .lede { font-size: 1.1875rem; max-width: 34rem; margin: 0 0 2rem; color: #24423d; }
-  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; }
+  .lede { font-size: clamp(1.125rem, 1.9vw, 1.375rem); line-height: 1.5; color: #e2ecea; max-width: 44rem; margin: 0 0 2rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; align-items: center; }
   .button {
-    display: inline-block; background: var(--kelp); color: #fff;
-    padding: 0.85rem 1.35rem; border-radius: 0.375rem;
+    display: inline-block; background: var(--sun); color: var(--kelp);
+    padding: 0.95rem 1.6rem; border-radius: 0.375rem;
     font-weight: 600; text-decoration: none;
   }
-  .button:hover { background: var(--tide); color: #fff; }
+  .button:hover { background: #fff; color: var(--kelp); }
+  .actions .quiet { color: var(--foam); }
+  .actions .quiet:hover { color: #fff; }
 
-  /* Ledger: the page's one visual idea */
-  .ledger {
-    background: var(--sheet); border: 1px solid var(--shoal);
-    border-radius: 0.5rem; padding: 1.5rem 1.5rem 1.25rem; margin: 0;
-    font-variant-numeric: tabular-nums;
-  }
-  .ledger figcaption { font-weight: 600; margin-bottom: 0.75rem; }
-  .ledger table { width: 100%; border-collapse: collapse; }
-  .ledger th, .ledger td { padding: 0.55rem 0; border-bottom: 1px solid var(--shoal); font-weight: 400; text-align: left; }
-  .ledger td { text-align: right; }
-  .ledger .off td { color: #9a5b1f; }
-  .ledger tfoot th, .ledger tfoot td { border-bottom: 0; padding-top: 0.9rem; font-weight: 600; }
-  .ledger tfoot td span {
-    background: var(--sun); padding: 0.15rem 0.5rem; border-radius: 0.25rem;
-  }
-  .ledger small { display: block; margin-top: 0.9rem; color: var(--muted); font-size: 0.875rem; }
+  /* The picture: many strands become one line */
+  .strands { margin: clamp(2rem, 4vw, 3rem) 0 0; }
+  .strands svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .strands path { fill: none; stroke-linecap: round; }
+  .strand { stroke: var(--foam); stroke-width: 3; opacity: 0.6; }
+  .one { stroke: var(--sun); stroke-width: 6; }
+  .dot { fill: var(--sun); }
+  .strands text { font-family: var(--body); font-size: 17px; fill: #a9c4bf; }
+  .strands .answer { fill: var(--sun); font-weight: 600; font-size: 19px; }
+  .strands figcaption { display: none; color: #a9c4bf; font-size: 0.9375rem; padding: 0.75rem 0 0; }
+  .hero-foot { height: clamp(2.5rem, 5vw, 4rem); }
 
-  /* Sections */
-  section { padding: 4rem 0; border-top: 1px solid var(--shoal); }
-  h2 {
+  @media (prefers-reduced-motion: no-preference) {
+    .strand, .one { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.7s ease-out forwards; }
+    .strand:nth-of-type(2) { animation-delay: 0.12s; }
+    .strand:nth-of-type(3) { animation-delay: 0.24s; }
+    .strand:nth-of-type(4) { animation-delay: 0.36s; }
+    .strand:nth-of-type(5) { animation-delay: 0.48s; }
+    .one { animation-duration: 0.9s; animation-delay: 1.7s; }
+    .dot, .answer { opacity: 0; animation: show 0.4s ease-out 2.5s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes show { to { opacity: 1; } }
+  }
+
+  /* Three ideas, set large */
+  .ideas { padding: clamp(3rem, 8vw, 6rem) 0 clamp(2rem, 5vw, 4rem); }
+  .idea {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1.5rem 4rem; align-items: baseline;
+    padding: clamp(1.75rem, 4vw, 3rem) 0; border-top: 1px solid var(--rule);
+  }
+  .idea:first-child { border-top: 0; padding-top: 0; }
+  .idea h2 {
     font-family: var(--display); font-weight: 700;
-    font-size: clamp(1.75rem, 3.2vw, 2.25rem);
-    letter-spacing: -0.025em; line-height: 1.1; margin: 0 0 2rem;
+    font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1; letter-spacing: -0.04em; margin: 0;
   }
-  .services { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; }
-  .services dt { font-family: var(--display); font-weight: 500; font-size: 1.3125rem; letter-spacing: -0.01em; margin-bottom: 0.5rem; }
-  .services dd { margin: 0; color: #24423d; }
+  .idea p { margin: 0; font-size: clamp(1.125rem, 1.7vw, 1.3125rem); line-height: 1.55; color: #24423d; max-width: 30rem; }
 
-  .about .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 4rem; }
-  .about p { margin: 0 0 1rem; max-width: 36rem; }
-  .facts { list-style: none; margin: 4.4rem 0 0; padding: 0; }
-  .facts li { padding: 0.7rem 0; border-bottom: 1px solid var(--shoal); }
-  .facts li:first-child { padding-top: 0; }
+  /* About */
+  .about { border-top: 1px solid var(--rule); padding: clamp(3rem, 7vw, 5rem) 0; }
+  .about .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 4rem; }
+  .about h2 { font-family: var(--display); font-weight: 700; font-size: clamp(1.75rem, 3.2vw, 2.25rem); letter-spacing: -0.025em; line-height: 1.1; margin: 0 0 1.25rem; }
+  .about p { margin: 0 0 1rem; max-width: 32rem; }
+  .facts { list-style: none; margin: 0; padding: 0; align-self: end; }
+  .facts li { padding: 0.8rem 0; border-bottom: 1px solid var(--rule); }
+  .facts li:first-child { border-top: 1px solid var(--rule); }
 
   /* Contact */
-  .contact { background: var(--kelp); color: #e7efed; border-top: 0; }
-  .contact h2 { color: #fff; margin-bottom: 1rem; }
+  .contact { background: var(--sun); color: var(--kelp); padding: clamp(3.5rem, 8vw, 6rem) 0; }
+  .contact h2 { font-family: var(--display); font-weight: 700; font-size: clamp(2rem, 5.4vw, 4rem); line-height: 1.02; letter-spacing: -0.035em; margin: 0 0 1.25rem; max-width: 16ch; text-wrap: balance; }
   .contact p { max-width: 34rem; margin: 0 0 2rem; }
-  .email {
-    font-family: var(--display); font-weight: 700;
-    font-size: clamp(1.5rem, 4.6vw, 3rem); letter-spacing: -0.03em;
-    color: var(--sun); text-decoration-thickness: 2px; overflow-wrap: anywhere;
+  .email { font-family: var(--display); font-weight: 700; font-size: clamp(1.375rem, 4vw, 2.5rem); letter-spacing: -0.03em; color: var(--kelp); text-decoration-thickness: 2px; overflow-wrap: anywhere; }
+  .email:hover { color: #000; }
+  .contact :focus-visible { outline-color: var(--kelp); }
+  .where { margin: 2rem 0 0 !important; font-size: 1rem; }
+  .where a { color: var(--kelp); }
+
+  footer { background: var(--kelp); color: #9fb6b0; padding: 1.5rem 0; font-size: 0.9375rem; }
+
+  @media (max-height: 820px) and (min-width: 46rem) {
+    .pitch { padding-top: 2rem; }
+    h1 { font-size: clamp(2.5rem, 5.4vw, 4.25rem); }
+    .strands svg { max-height: 40vh; }
   }
-  .email:hover { color: #fff; }
-  .contact :focus-visible { outline-color: var(--sun); }
-  .where { margin-top: 2rem !important; color: #b9cdc8; }
-  .where a { color: #e7efed; }
-
-  footer { background: var(--kelp); color: #9fb6b0; padding: 1.5rem 0 2rem; font-size: 0.9375rem; }
-  footer .wrap > div { border-top: 1px solid #2a4a44; padding-top: 1.5rem; }
-
-  @media (max-width: 52rem) {
-    .hero { padding: 2rem 0 3.5rem; }
-    .hero .wrap, .about .wrap { grid-template-columns: 1fr; gap: 2.5rem; }
-    .services { grid-template-columns: 1fr; gap: 2rem; }
-    .facts { margin-top: 0; }
-    section { padding: 3rem 0; }
+  @media (max-width: 46rem) {
     .top-link { display: none; }
+    .idea, .about .wrap { grid-template-columns: 1fr; }
+    .idea { gap: 0.75rem; }
+    .strands text { display: none; }
+    .strands figcaption { display: block; }
+    .strand { stroke-width: 4; }
+    .one { stroke-width: 9; }
   }
 </style>
 </head>
 <body>
 
-<header class="top">
+<header class="hero">
   <div class="wrap">
-    <a class="wordmark" href="/">ToshiData</a>
-    <a class="top-link" href="mailto:sam.brown@toshidata.io">sam.brown@toshidata.io</a>
+    <div class="top">
+      <a class="wordmark" href="/">ToshiData</a>
+      <a class="top-link" href="mailto:sam.brown@toshidata.io">sam.brown@toshidata.io</a>
+    </div>
+
+    <div class="pitch">
+      <h1>Answers to questions you didn't know to ask.</h1>
+      <p class="lede">ToshiData connects the systems your business runs on, turns them into one picture you can trust, and automates the busywork around it. You get your time back for the part of the business you love.</p>
+      <div class="actions">
+        <a class="button" href="mailto:sam.brown@toshidata.io?subject=Project%20inquiry">Email Sam</a>
+        <a class="quiet" href="https://www.upwork.com/freelancers/~010d176ce3ed0cba55">See reviews on Upwork</a>
+      </div>
+    </div>
+
+    <figure class="strands">
+      <svg viewBox="0 0 1200 380" preserveAspectRatio="xMinYMid meet" role="img" aria-labelledby="strands-title">
+        <title id="strands-title">Five separate strands, labelled sales, payments, customers, books and operations, weave together into one clear line.</title>
+        <path class="strand" pathLength="1" d="M0,40 C140,40 190,160 310,130 S480,30 570,100 S710,190 770,190"/>
+        <path class="strand" pathLength="1" d="M0,115 C120,115 210,30 330,70 S490,210 590,160 S720,190 770,190"/>
+        <path class="strand" pathLength="1" d="M0,190 C100,190 190,270 310,240 S470,100 580,210 S710,190 770,190"/>
+        <path class="strand" pathLength="1" d="M0,265 C130,265 220,160 340,200 S480,330 590,260 S710,190 770,190"/>
+        <path class="strand" pathLength="1" d="M0,340 C150,340 230,310 330,320 S490,250 600,300 S720,190 770,190"/>
+        <path class="one" pathLength="1" d="M770,190 L1160,190"/>
+        <circle class="dot" cx="1172" cy="190" r="11"/>
+        <text x="0" y="24">Sales</text>
+        <text x="0" y="99">Payments</text>
+        <text x="0" y="174">Customers</text>
+        <text x="0" y="249">Books</text>
+        <text x="0" y="324">Operations</text>
+        <text class="answer" x="1160" y="160" text-anchor="end">One clear picture</text>
+      </svg>
+      <figcaption>Sales, payments, customers, books and operations, brought into one clear picture.</figcaption>
+    </figure>
+    <div class="hero-foot"></div>
   </div>
 </header>
 
 <main>
-  <div class="hero">
+  <section class="ideas">
     <div class="wrap">
-      <div>
-        <h1>Your numbers should agree with each other.</h1>
-        <p class="lede">ToshiData is Sam Brown's analytics consultancy. I connect the systems your business already runs, build one model everyone trusts, and put it in dashboards your leadership will use.</p>
-        <div class="actions">
-          <a class="button" href="mailto:sam.brown@toshidata.io?subject=Project%20inquiry">Email Sam</a>
-          <a href="https://www.upwork.com/freelancers/~010d176ce3ed0cba55">See reviews on Upwork</a>
-        </div>
+      <div class="idea">
+        <h2>See it.</h2>
+        <p>Sales, payments, customers and books usually live in separate systems. I bring them together so you can read your whole business at a glance.</p>
       </div>
-
-      <figure class="ledger">
-        <figcaption>One month of revenue, four answers</figcaption>
-        <table>
-          <tbody>
-            <tr class="off"><th scope="row">Point of sale</th><td>412,880</td></tr>
-            <tr class="off"><th scope="row">Payments</th><td>409,115</td></tr>
-            <tr class="off"><th scope="row">CRM</th><td>431,002</td></tr>
-            <tr><th scope="row">Accounting</th><td>410,347</td></tr>
-          </tbody>
-          <tfoot>
-            <tr><th scope="row">After tie-out</th><td><span>410,347</span></td></tr>
-          </tfoot>
-        </table>
-        <small>Example figures. Every model I build is tied out to the books before you see a chart.</small>
-      </figure>
-    </div>
-  </div>
-
-  <section>
-    <div class="wrap">
-      <h2>What I do</h2>
-      <dl class="services">
-        <div>
-          <dt>Dashboards and reporting</dt>
-          <dd>Power BI on Microsoft Fabric, Snowflake, Azure or the database you already have. Executive KPIs on a clean model, in reports that load fast.</dd>
-        </div>
-        <div>
-          <dt>Data pipelines and integrations</dt>
-          <dd>Your ERP, point of sale, CRM, accounting and payment tools, pulled through their APIs into one source of truth that refreshes itself.</dd>
-        </div>
-        <div>
-          <dt>AI automation</dt>
-          <dd>Workflows and agents built with n8n, Zapier, Make and Claude that take intake, follow-ups, data entry and reporting off your plate.</dd>
-        </div>
-      </dl>
+      <div class="idea">
+        <h2>Trust it.</h2>
+        <p>Every number is checked against your books before it reaches a dashboard, so your meetings are spent deciding, with nobody arguing over whose spreadsheet is right.</p>
+      </div>
+      <div class="idea">
+        <h2>Let it run.</h2>
+        <p>Reports that refresh themselves. Follow-ups, data entry and handoffs handled automatically, with AI where it helps. Built once, and it keeps working.</p>
+      </div>
     </div>
   </section>
 
   <section class="about">
     <div class="wrap">
       <div>
-        <h2>About Sam</h2>
-        <p>I spent five years in finance at Charles Schwab, where I wrote Schwab Bank's first recovery plan and then automated how it was produced. That second part turned out to be the work I never get tired of.</p>
-        <p>I earned an M.S. in Business Analytics and have worked independently since 2021, with companies from small businesses to national organizations. The approach is the same each time: learn the whole process, then build it to run itself.</p>
+        <h2>I'm Sam Brown</h2>
+        <p>I started in finance at Charles Schwab, where I wrote the bank's first recovery plan and then automated how it was produced. That second part became my career.</p>
+        <p>Since 2021 I've worked independently with companies from small businesses to national organizations. I learn how the whole process works first, then build it to run itself.</p>
       </div>
       <ul class="facts">
         <li>10+ years in data, analytics and finance</li>
         <li>M.S. Business Analytics, University of Denver</li>
         <li>Top Rated Plus on Upwork, 100% Job Success</li>
-        <li>Documented handoff and training on every build</li>
       </ul>
     </div>
   </section>
 
   <section class="contact" id="contact">
     <div class="wrap">
-      <h2>Start with a sentence or two</h2>
-      <p>Tell me what's broken or what you wish you could see. I'll tell you how I'd approach it, and if it's a fit we'll set up a free 30-minute call.</p>
+      <h2>Tell me what you wish you could see.</h2>
+      <p>A sentence or two is enough. I'll tell you how I'd approach it, and if it's a fit we'll set up a free 30-minute call.</p>
       <a class="email" href="mailto:sam.brown@toshidata.io?subject=Project%20inquiry">sam.brown@toshidata.io</a>
       <p class="where">Based in Malibu, California, working remotely. Also on <a href="https://www.upwork.com/freelancers/~010d176ce3ed0cba55">Upwork</a>.</p>
     </div>
@@ -217,7 +221,7 @@
 </main>
 
 <footer>
-  <div class="wrap"><div>&copy; 2026 ToshiData LLC</div></div>
+  <div class="wrap">&copy; 2026 ToshiData LLC</div>
 </footer>
 
 </body>
