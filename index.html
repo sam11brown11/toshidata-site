@@ -104,8 +104,14 @@
   .about .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem 4rem; }
   .about h2 { font-family: var(--display); font-weight: 700; font-size: clamp(1.75rem, 3.2vw, 2.25rem); letter-spacing: -0.025em; line-height: 1.1; margin: 0 0 1.25rem; }
   .about p { margin: 0 0 1rem; max-width: 32rem; }
-  .facts { list-style: none; margin: 0; padding: 0; align-self: end; }
-  .facts li { padding: 0.8rem 0; border-bottom: 1px solid var(--rule); }
+  .about .range {
+    font-family: var(--display); font-weight: 500; color: var(--kelp);
+    font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.2; letter-spacing: -0.02em;
+    margin: 1.75rem 0; max-width: 30rem; text-wrap: balance;
+  }
+  .facts { list-style: none; margin: 0; padding: 0; align-self: center; }
+  .facts li { padding: 1rem 0; border-bottom: 1px solid var(--rule); font-size: 1.125rem; }
+  .facts strong { font-family: var(--display); font-weight: 700; font-size: 1.75rem; letter-spacing: -0.03em; margin-right: 0.35rem; }
   .facts li:first-child { border-top: 1px solid var(--rule); }
 
   /* Contact */
@@ -199,13 +205,15 @@
     <div class="wrap">
       <div>
         <h2>I'm Sam Brown</h2>
-        <p>I started in finance at Charles Schwab, where I wrote the bank's first recovery plan and then automated how it was produced. That second part became my career.</p>
-        <p>Since 2021 I've worked independently with companies from small businesses to national organizations. I learn how the whole process works first, then build it to run itself.</p>
+        <p>For more than ten years I've turned scattered data into clear answers for companies of every size, from small businesses and Series A startups to national organizations.</p>
+        <p class="range">Finance, healthcare, energy, food service, higher education, sports, live events and wildlife research.</p>
+        <p>Different industries, same approach each time: learn how the whole business works first, then build something that keeps running without me.</p>
       </div>
       <ul class="facts">
-        <li>10+ years in data, analytics and finance</li>
-        <li>M.S. Business Analytics, University of Denver</li>
-        <li>Top Rated Plus on Upwork, 100% Job Success</li>
+        <li><strong>Top Rated Plus</strong> on Upwork</li>
+        <li><strong>100%</strong> Job Success</li>
+        <li><strong>5.0</strong> on every client review</li>
+        <li><strong>10+ years</strong> in data and analytics</li>
       </ul>
     </div>
   </section>
