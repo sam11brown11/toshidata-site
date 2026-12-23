@@ -10,20 +10,21 @@
 <meta property="og:url" content="https://toshidata.io/">
 <meta property="og:title" content="ToshiData | One place to see your whole business">
 <meta property="og:description" content="One clear picture of your business, and the busywork around it handled automatically.">
-<meta name="theme-color" content="#10302b">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310302b'/%3E%3Cpath d='M8 10h16M16 10v13' stroke='%23e9c46a' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0f2a3d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Ccircle cx='48' cy='48' r='48' fill='%230f2a3d'/%3E%3Cg fill='none' stroke-linecap='round' stroke-width='7'%3E%3Cpath d='M20 33C26 24 32 42 38 33C44 26 50 39 56 33L76 33' stroke='%23e8dcc6'/%3E%3Cpath d='M20 48C26 39 32 57 38 48C44 41 50 54 56 48L76 48' stroke='%236fc1d6'/%3E%3Cpath d='M20 63C26 54 32 72 38 63C44 56 50 69 56 63L76 63' stroke='%23e8dcc6'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --kelp: #10302b;      /* deep water: hero, footer, ink */
-    --tide: #1f6f6b;      /* links on light ground */
-    --foam: #cfe2de;      /* strands, soft text on dark */
-    --paper: #f6f8f7;     /* light ground */
-    --rule: #dce9e6;      /* hairlines */
-    --sun: #e9c46a;       /* the one clear line */
-    --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --kelp: #0f2a3d;      /* deep water: hero, footer, ink */
+    --tide: #1a6480;      /* links on light ground */
+    --foam: #d3e3ea;      /* strands, soft text on dark */
+    --paper: #f8f6f0;     /* light ground */
+    --rule: #e4dece;      /* hairlines */
+    --sun: #6fc1d6;       /* shallow water: the one clear line */
+    --sand: #e8dcc6;      /* sand: the contact block */
+    --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
     --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   }
   *, *::before, *::after { box-sizing: border-box; }
@@ -39,8 +40,9 @@
 
   /* Hero */
   .hero { background: var(--kelp); color: #fff; overflow: hidden; }
-  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-top: 1.75rem; }
-  .wordmark { font-family: var(--display); font-weight: 700; font-size: 1.375rem; letter-spacing: -0.02em; color: #fff; text-decoration: none; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1.75rem; }
+  .wordmark { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--display); font-weight: 600; font-size: 1.5rem; line-height: 1; letter-spacing: -0.045em; color: #fff; text-decoration: none; }
+  .wordmark svg { width: 2.25rem; height: 2.25rem; flex: none; }
   .top-link { color: var(--foam); font-weight: 500; font-size: 1rem; }
   .top-link:hover { color: #fff; }
   .pitch { padding-top: clamp(2.75rem, 6vw, 4.5rem); }
@@ -50,7 +52,7 @@
     line-height: 1; letter-spacing: -0.04em;
     margin: 0 0 1.75rem; text-wrap: balance;
   }
-  .lede { font-size: clamp(1.125rem, 1.9vw, 1.375rem); line-height: 1.5; color: #e2ecea; max-width: 44rem; margin: 0 0 2rem; }
+  .lede { font-size: clamp(1.125rem, 1.9vw, 1.375rem); line-height: 1.5; color: #e3ecf1; max-width: 44rem; margin: 0 0 2rem; }
   .actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1.75rem; align-items: center; }
   .button {
     display: inline-block; background: var(--sun); color: var(--kelp);
@@ -68,9 +70,9 @@
   .strand { stroke: var(--foam); stroke-width: 3; opacity: 0.6; }
   .one { stroke: var(--sun); stroke-width: 6; }
   .dot { fill: var(--sun); }
-  .strands text { font-family: var(--body); font-size: 17px; fill: #a9c4bf; }
+  .strands text { font-family: var(--body); font-size: 17px; fill: #a9c0cc; }
   .strands .answer { fill: var(--sun); font-weight: 600; font-size: 19px; }
-  .strands figcaption { display: none; color: #a9c4bf; font-size: 0.9375rem; padding: 0.75rem 0 0; }
+  .strands figcaption { display: none; color: #a9c0cc; font-size: 0.9375rem; padding: 0.75rem 0 0; }
   .hero-foot { height: clamp(2.5rem, 5vw, 4rem); }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -106,7 +108,7 @@
     font-size: clamp(1.75rem, 4.2vw, 3rem); line-height: 1.08; letter-spacing: -0.03em;
     margin: 0 0 1rem; max-width: 22ch; text-wrap: balance;
   }
-  .next p:last-child { margin: 0; color: #e2ecea; max-width: 34rem; font-size: clamp(1.125rem, 1.7vw, 1.3125rem); line-height: 1.55; }
+  .next p:last-child { margin: 0; color: #e3ecf1; max-width: 34rem; font-size: clamp(1.125rem, 1.7vw, 1.3125rem); line-height: 1.55; }
 
   /* About */
   .about { border-top: 1px solid var(--rule); padding: clamp(3rem, 7vw, 5rem) 0; }
@@ -124,7 +126,7 @@
   .facts li:first-child { border-top: 1px solid var(--rule); }
 
   /* Contact */
-  .contact { background: var(--sun); color: var(--kelp); padding: clamp(3.5rem, 8vw, 6rem) 0; }
+  .contact { background: var(--sand); color: var(--kelp); padding: clamp(3.5rem, 8vw, 6rem) 0; }
   .contact h2 { font-family: var(--display); font-weight: 700; font-size: clamp(2rem, 5.4vw, 4rem); line-height: 1.02; letter-spacing: -0.035em; margin: 0 0 1.25rem; max-width: 16ch; text-wrap: balance; }
   .contact p { max-width: 34rem; margin: 0 0 2rem; }
   .email { font-family: var(--display); font-weight: 700; font-size: clamp(1.375rem, 4vw, 2.5rem); letter-spacing: -0.03em; color: var(--kelp); text-decoration-thickness: 2px; overflow-wrap: anywhere; }
@@ -133,7 +135,7 @@
   .where { margin: 2rem 0 0 !important; font-size: 1rem; }
   .where a { color: var(--kelp); }
 
-  footer { background: var(--kelp); color: #9fb6b0; padding: 1.5rem 0; font-size: 0.9375rem; }
+  footer { background: var(--kelp); color: #9fb3c2; padding: 1.5rem 0; font-size: 0.9375rem; }
 
   @media (max-height: 820px) and (min-width: 46rem) {
     .pitch { padding-top: 2rem; }
@@ -156,7 +158,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="top">
-      <a class="wordmark" href="/">ToshiData</a>
+      <a class="wordmark" href="/" aria-label="ToshiData, home"><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="44" fill="none" stroke="#e8dcc6" stroke-width="4"/><g fill="none" stroke-width="5" stroke-linecap="round"><path d="M20 34 C26 25 32 43 38 34 C44 27 50 40 56 34 C60 31 64 36 68 34 L76 34" stroke="#e8dcc6"/><path d="M20 48 C26 39 32 57 38 48 C44 41 50 54 56 48 C60 45 64 50 68 48 L76 48" stroke="#6fc1d6"/><path d="M20 62 C26 53 32 71 38 62 C44 55 50 68 56 62 C60 59 64 64 68 62 L76 62" stroke="#e8dcc6"/></g></svg><span>toshidata</span></a>
       <a class="top-link" href="mailto:sam.brown@toshidata.io">sam.brown@toshidata.io</a>
     </div>
 
